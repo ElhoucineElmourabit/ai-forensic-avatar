@@ -1,0 +1,26 @@
+# NLP
+agno
+tavily-python
+python-dotenv
+elevenlabs
+groq
+openai
+ipywidgets
+
+# YOLO
+ultralytics
+
+# OCR
+# paddleocr
+# paddlepaddle
+# opencv-python
+easyocr 
+torch 
+torchvision 
+opencv-python
+
+# API
+fastapi<0.126
+uvicorn
+python-multipart
+sqlalchemy

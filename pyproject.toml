@@ -1,0 +1,27 @@
+[project]
+name = "forensic-engine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agno",
+    "pydantic>=2",
+    "paddleocr",
+    "paddlepaddle",
+    "opencv-python",
+    "ultralytics",
+    "fastapi[standard]<0.126",
+    "uvicorn",
+    "python-dotenv>=1.2.1",
+    "elevenlabs>=2.27.0",
+    "groq>=1.0.0",
+    "openai>=2.14.0",
+    "ipywidgets>=8.1.8",
+    "easyocr>=1.7.2",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+    "python-multipart>=0.0.21",
+    "sqlalchemy>=2.0.45",
+    "tavily-python>=0.7.17",
+]
